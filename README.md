@@ -15,7 +15,7 @@ About info-gen.in
 
 ## 🌟 Features
 
-- **Multiple Schema Types:** Generate dummy records for Sales, Order Logistics, Mail, Green Marketing and more.
+- **Multiple Schema Types: ** Generate dummy records for Sales, Order Logistics, Mail, Green Marketing, HR recruitment and more.
 - **Instant Export:** Export tabular outputs directly to clean, formatted `.csv` files.
 - **Privacy-Safe:** 100% synthetic data—no real-world personal identifiable information (PII) involved.
 - **No Signup Required:** Free to use directly in your browser without account creation or API keys.
@@ -56,6 +56,7 @@ and more....
 ## 📁 Newly added schemas
 | Dataset Category | Output Format | Common Use Cases |
 | :--- | :--- | :--- |
+| **Recruitment** | CSV / Tabular | HR analytics, PowerBI / Tableau dashboards, classification models, clustering |
 | **Purchases** | CSV / Tabular | Logistics analytics, PowerBI / Tableau dashboards , classification models, SQL query testing, clustering |
 | **Bank loan** | CSV / Tabular | Finance analytics, PowerBI / Tableau dashboards , classification models, SQL query testing, clustering |
 | **Hospital Administration** | CSV / Tabular | Health care analytics, PowerBI / Tableau dashboards , classification models |
