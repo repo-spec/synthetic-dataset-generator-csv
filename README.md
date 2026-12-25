@@ -31,6 +31,10 @@ Use the links below to jump directly to the live browser generators on **info-ge
 * **[Core Datasets (Homepage)](https://info-gen.in/?utm_source=github&utm_medium=readme)** — Healthcare, Retail Sales, Employee Attrition, and Mail/Spam classification data.
 * **[Business & Finance Datasets](https://info-gen.in/NextPage?utm_source=github&utm_medium=readme)** — Customer Churn, Financial Transactions, Semiconductor Sales, and Supply Chain Logistics.
 * **[Operations & Marketing Datasets](https://info-gen.in/ThirdPage?utm_source=github&utm_medium=readme)** — Warehouse Management, Inventory Forecasting, and Green Marketing analytics.
+* **[Sales Datasets] (https://info-gen.in/sales_datasets_csv?utm_source=github&utm_medium=readme)** — sales analytics.
+* **[Employee Attrition, Employee Retention & Recruitment Datasets] (https://info-gen.in/HR_datasets_csv?utm_source=github&utm_medium=readme)** — HR analytics.
+* **[Warehouse management, Order logistics and Purchase Datasets] (https://info-gen.in/Warehousemanagement_logisitics_supplychain_datasets_csv?utm_source=github&utm_medium=readme)** — Warehouse management, Supply Chain Logistics.
+* **[Cardiovascular Disease, Alzheimer's Disease, Malaria & Hospital Administration Datasets] (https://info-gen.in/health_care_datasets_csv?utm_source=github&utm_medium=readme)** —Cardiovascular Disease, Alzheimer's Disease, Malaria & Hospital Administration predictive analytics.
 
 ---
 
